@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home | Dashboard</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #dff6f5, #e8fbfa);
+      color: #1f2937;
+    }
+
+    /* Navbar */
+    nav {
+      background: #ffffff;
+      padding: 18px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #38b2ac;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+      font-weight: 500;
+      color: #4b5563;
+    }
+
+    nav ul li:hover {
+      color: #38b2ac;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 100px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 46px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text span {
+      color: #38b2ac;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      color: #6b7280;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons button {
+      padding: 14px 30px;
+      border-radius: 30px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      margin-right: 15px;
+    }
+
+    .btn-primary {
+      background: #38b2ac;
+      color: white;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #38b2ac;
+      color: #38b2ac;
+    }
+
+    /* Card Section */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      padding: 40px 100px 80px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      color: #38b2ac;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #6b7280;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+      }
+
+      nav {
+        padding: 18px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Nexus</div>
+<ul>
+  <li><a href="home.html">Home</a></li>
+  <li><a href="#">Features</a></li>
+  <li><a href="#">Pricing</a></li>
+  <li><a href="index.html">Logout</a></li>
+</ul>
+
+
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Start your <span>journey</span> with us</h1>
+      <p>
+        Build modern applications with a clean UI, secure login,
+        and smooth user experience.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn-primary">Get Started</button>
+        <button class="btn-outline">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cards -->
+  <section class="cards">
+    <div class="card">
+      <h3>🚀 Fast Performance</h3>
+      <p>
+        Optimized system for smooth and fast performance across devices.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🔒 Secure Login</h3>
+      <p>
+        Your data is protected with industry-level security standards.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>🎨 Modern UI</h3>
+      <p>
+        Clean, attractive design inspired by modern applications.
+      </p>
+    </div>
+  </section>
+
+</body>
+</html>
